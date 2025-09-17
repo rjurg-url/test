@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weer-dashboard — Montfoort</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0}
+body{display:flex;align-items:flex-start;justify-content:center;min-height:100vh;background:#f3f6fb;padding:24px}
+.card{width:980px;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(20,30,60,.08);overflow:hidden}
+header{display:flex;gap:16px;align-items:center;padding:18px 22px;border-bottom:1px solid #eef2f7}
+header img{width:72px;height:72px;object-fit:cover;border-radius:8px}
+header h1{font-size:20px;margin:0}
+header p{margin:0;color:#6b7280}
+.content{display:grid;grid-template-columns:1fr 380px;gap:18px;padding:18px}
+.main{padding:12px}
+.current{display:flex;align-items:center;gap:18px}
+.temp{font-size:56px;font-weight:700}
+.cond{font-size:18px;color:#374151}
+.meta{margin-top:10px;color:#6b7280}
+.forecast{display:flex;gap:12px;margin-top:16px}
+.day{background:#f8fafc;padding:10px;border-radius:10px;text-align:center;flex:1}
+.day small{display:block;color:#6b7280}
+.sidebar{border-left:1px solid #f1f5f9;padding-left:18px}
+.map{width:100%;height:200px;border-radius:8px;object-fit:cover;background:#e6eef8}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:#0ea5a4;color:#fff;text-decoration:none;margin-top:12px}
+footer{padding:12px 18px;border-top:1px solid #eef2f7;color:#6b7280;font-size:13px}
+</style>
+</head>
+<body>
+<div class="card">
+<header>
+<img id="townImage" alt="Montfoort">
+<div>
+<h1>Weer-dashboard — Montfoort</h1>
+<p id="locText">Laden…</p>
+</div>
+</header>
+
+
+<div class="content">
+<div class="main">
+<div class="current">
+<div>
+<div class="temp" id="temperature">—°C</div>
+<div class="cond" id="condition">—</div>
+<div class="meta" id="meta">Luchtvochtigheid: — • Windsnelheid: — m/s</div>
+</div>
+</div>
+
+
+<div class="forecast" id="forecast"></div>
+</div>
+
+
+</html>
+
+
